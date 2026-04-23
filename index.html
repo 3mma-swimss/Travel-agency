@@ -2,43 +2,82 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Travel Agency Page</title>
-  <meta name="description" content="travel agency">
+  <title>Safari Kenya | Discover the Wild</title>
+  <meta name="description" content="Premium Kenya Travel Agency">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-  <h1>Travel Destinations</h1>
-  <p>The travel destinations are Mexico, Spain and Brazil.</p>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">Safari<span>Kenya</span></a>
+      <ul class="nav-links">
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#itineraries">Top Itineraries</a></li>
+        <li><a href="#" class="btn-cta">Book Safari</a></li>
+      </ul>
+    </div>
+  </nav>
 
-  <h2>Packages</h2> 
-  <p>The various packages include:</p>
-  <ul>
-    <li><a href="https://www.freecodecamp.org/learn" target="_blank">Group Travels</a></li> 
-    <li><a href="https://www.freecodecamp.org/learn" target="_blank">Private Tours</a></li>
-  </ul>
+  <header class="hero">
+    <h1>Experience the Magic of Kenya</h1>
+    <p>From the endless plains of the Mara to the red dust of Tsavo.</p>
+  </header>
 
-  <h2>Top Itineraries</h2>
+  <main class="container">
+    <section id="destinations">
+      <h2>Our Iconic Destinations</h2>
+      <p class="section-intro">We specialize in world-class experiences across <strong>Masai Mara</strong>, <strong>Tsavo East & West</strong>, and <strong>Amboseli</strong>.</p>
+    </section>
 
-  <figure>
-    <a href="https://www.freecodecamp.org/learn" target="_blank">
-      <img src="https://cdn.freecodecamp.org/curriculum/labs/colosseo.jpg" alt="picture of a colosseo">
-    </a>
-    <figcaption>Picture of a colosseo</figcaption>
-  </figure>
+    <section id="packages">
+      <h2>Safari Packages</h2> 
+      <p>Choose your way to explore the wild:</p>
+      <div class="package-list">
+        <div class="package-item">
+          <h3>Group Big Five Safari</h3>
+          <p>Join fellow travelers on an epic 5-day journey through the Mara.</p>
+          <a href="#">View Details</a>
+        </div>
+        <div class="package-item">
+          <h3>Private Luxury Tours</h3>
+          <p>Exclusive 4x4 vehicles and luxury tented camps for a bespoke experience.</p>
+          <a href="#">View Details</a>
+        </div>
+      </div>
+    </section>
 
-  <figure>
-    <a href="https://www.freecodecamp.org/learn" target="_blank">
-      <img src="https://cdn.freecodecamp.org/curriculum/labs/alps.jpg" alt="picture of alps">
-    </a>
-    <figcaption>Picture of alps</figcaption>
-  </figure>
+    <section id="itineraries">
+      <h2>Top Itineraries</h2>
+      <div class="itinerary-grid">
+        <figure>
+          <div class="img-container">
+            <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=600&q=80" alt="Masai Mara Lion">
+          </div>
+          <figcaption><strong>The Great Migration</strong><br>Masai Mara National Reserve</figcaption>
+        </figure>
 
-  <figure>
-    <a href="https://www.freecodecamp.org/learn" target="_blank">
-      <img src="https://cdn.freecodecamp.org/curriculum/labs/sea.jpg" alt="picture of sea">
-    </a>
-    <figcaption>Picture of sea</figcaption>
-  </figure>
+        <figure>
+          <div class="img-container">
+            <img src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=600&q=80" alt="Tsavo Elephants">
+          </div>
+          <figcaption><strong>The Red Elephants</strong><br>Tsavo East National Park</figcaption>
+        </figure>
 
+        <figure>
+          <div class="img-container">
+            <img src="https://images.unsplash.com/photo-1519066635075-86646394467d?auto=format&fit=crop&w=600&q=80" alt="Amboseli Kilimanjaro">
+          </div>
+          <figcaption><strong>Views of Kilimanjaro</strong><br>Amboseli National Park</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Safari Kenya Travel. Karibu Sana!</p>
+  </footer>
 </body>
 </html>
